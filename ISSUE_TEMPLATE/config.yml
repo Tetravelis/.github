@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Tetravelis Support Server (Discord)
+    url: https://discord.gg/U7dYrdTNHj
+    about: Ask setup questions in English or Russian.
+  - name: Security Vulnerability Report
+    url: https://github.com/Tetravelis/.github/blob/main/SECURITY.md
+    about: Report security issues privately instead of opening a public issue.
