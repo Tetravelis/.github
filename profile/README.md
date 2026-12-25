@@ -28,7 +28,7 @@ Public invite links and self-hosting guides will be published as each bot comple
 
 ### Desktop tools
 
-- **shotpot:** Fast, lightweight, offline screenshot editor for Windows (Tauri 2, Rust, TypeScript) with zero-leak cryptographic Blur and Pixelate redaction. Available at [raidshadowmc-sudo/shotpot](https://github.com/raidshadowmc-sudo/shotpot).
+- **shotpot:** Fast, lightweight, offline screenshot editor for Windows (Tauri 2, Rust, TypeScript) with zero-leak cryptographic Blur and Pixelate redaction. Available at [itranonce/shotpot](https://github.com/itranonce/shotpot).
 
 ## Support and community
 
